@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SalesCaptureは営業会議の録音、文字起こし、要約、フォローアップ材料をローカルで残すmacOSデスクトップアプリです。">
+  <title>SalesCapture - 商談記録をローカルで整えるmacOSアプリ</title>
+  <link rel="icon" href="assets/SalesCaptureIcon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" aria-label="SalesCapture navigation">
+    <a class="brand" href="#top" aria-label="SalesCapture">
+      <img src="assets/SalesCaptureIcon.png" alt="" width="32" height="32">
+      <span>SalesCapture</span>
+    </a>
+    <nav aria-label="ページ内ナビゲーション">
+      <a href="#workflow">流れ</a>
+      <a href="#artifacts">保存内容</a>
+      <a href="#requirements">動作条件</a>
+      <a class="nav-download" href="#download">ダウンロード</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-scene" aria-hidden="true">
+        <div class="hero-dashboard">
+          <div class="dashboard-topbar">
+            <span></span>
+            <strong>Recordings</strong>
+            <em>Local</em>
+          </div>
+          <div class="dashboard-body">
+            <div class="audio-stack">
+              <div class="audio-track">
+                <span>mic.wav</span>
+                <b></b>
+              </div>
+              <div class="audio-track speaker">
+                <span>speaker.m4a</span>
+                <b></b>
+              </div>
+            </div>
+            <div class="transcript-pane">
+              <p><strong>Customer</strong> 導入時の現場負荷を下げたいです。</p>
+              <p><strong>Me</strong> 既存の商談フローに合わせて整理します。</p>
+            </div>
+            <div class="summary-pane">
+              <span>summary.json</span>
+              <ul>
+                <li>顧客課題</li>
+                <li>決定事項</li>
+                <li>次アクション</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Local-first sales meeting capture</p>
+        <h1 id="hero-title">SalesCapture</h1>
+        <p class="hero-statement">商談後のフォローアップを、録音停止から短時間で整える</p>
+        <p class="hero-copy">
+          マイク音声と相手側のシステム音声を別々に保存し、文字起こし、要約、次アクション、フォローアップ文面の下書きまで、このMac上で扱えます。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-action" href="downloads/SalesCapture-0.2.0.app.zip" download>
+            macOS版をダウンロード
+          </a>
+          <a class="secondary-action" href="#requirements">
+            利用前の注意を見る
+          </a>
+        </div>
+        <ul class="hero-points" aria-label="SalesCaptureの主な特徴">
+          <li>マイク / 相手音声をチャンネル分離</li>
+          <li>文字起こしと要約はローカル保存</li>
+          <li>公証済みビルド 0.2.0</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="release-strip" aria-label="配布情報">
+      <div>
+        <span class="label">Version</span>
+        <strong>0.2.0</strong>
+      </div>
+      <div>
+        <span class="label">Platform</span>
+        <strong>macOS 26+</strong>
+      </div>
+      <div>
+        <span class="label">Storage</span>
+        <strong>Local-first</strong>
+      </div>
+      <div>
+        <span class="label">Build</span>
+        <strong>Notarized</strong>
+      </div>
+    </section>
+
+    <section id="workflow" class="section timeline-section" aria-labelledby="workflow-title">
+      <div class="section-heading">
+        <p class="eyebrow">Workflow</p>
+        <h2 id="workflow-title">商談メモを作るための流れを短くする</h2>
+        <p>録音アプリとしての土台を先に固め、商談中の提案機能は後段で追加できるようにしています。今のLPでは、まず録音後の整理がどこまで進むかを明確に見せます。</p>
+      </div>
+      <div class="timeline-grid">
+        <article>
+          <span class="step-number">01</span>
+          <h3>録音する</h3>
+          <p>自分のマイク音声と、Macで再生される相手側音声を別artifactとして記録します。</p>
+        </article>
+        <article>
+          <span class="step-number">02</span>
+          <h3>確認する</h3>
+          <p>録音停止後に文字起こし、要約、顧客課題、反論、決定事項を見直せます。</p>
+        </article>
+        <article>
+          <span class="step-number">03</span>
+          <h3>共有する</h3>
+          <p>次アクションとフォローアップ文面の下書きを、商談後の送付や社内共有に使えます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="artifacts" class="section product-preview" aria-labelledby="artifacts-title">
+      <div class="preview-copy">
+        <p class="eyebrow">Artifacts</p>
+        <h2 id="artifacts-title">残るファイルが明確なので、テスト結果を追いやすい</h2>
+        <p>録音ごとに音声、文字起こし、要約、診断情報を分けて保存します。権限や音声入力で問題が起きた場合も、どの段階で詰まったかを確認しやすい構成です。</p>
+      </div>
+      <div class="artifact-table" role="table" aria-label="保存アーティファクト">
+        <div role="row">
+          <span role="cell"><code>mic.wav</code></span>
+          <strong role="cell">自分の発話</strong>
+        </div>
+        <div role="row">
+          <span role="cell"><code>speaker.m4a</code></span>
+          <strong role="cell">相手側の音声</strong>
+        </div>
+        <div role="row">
+          <span role="cell"><code>transcript.json</code></span>
+          <strong role="cell">発話ログ</strong>
+        </div>
+        <div role="row">
+          <span role="cell"><code>summary.json</code></span>
+          <strong role="cell">営業メモ</strong>
+        </div>
+        <div role="row">
+          <span role="cell"><code>diagnostics.json</code></span>
+          <strong role="cell">権限と生成状態</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section trust-section" aria-labelledby="trust-title">
+      <div class="trust-copy">
+        <p class="eyebrow">Local-first</p>
+        <h2 id="trust-title" data-testid="local-first-statement">音声・文字起こし・要約はこのMacに保存</h2>
+        <p>初期検証では、録音、文字起こし、要約、Markdown exportをローカルで完結させます。クラウド連携、チーム共有、CRM連携は、録音体験が安定してから段階的に判断する設計です。</p>
+      </div>
+      <div class="trust-list" aria-label="ローカルファーストの確認項目">
+        <p><strong>会議botなし</strong><span>相手を招待せず、Mac側の音声を取得します。</span></p>
+        <p><strong>チャンネル分離</strong><span>AIの推定ではなく、音声チャンネルから話者を整理します。</span></p>
+        <p><strong>診断つき</strong><span>権限不足や空artifactを診断情報に残します。</span></p>
+      </div>
+    </section>
+
+    <section id="requirements" class="section requirements">
+      <div class="section-heading">
+        <p class="eyebrow">Before install</p>
+        <h2>利用前に確認すること</h2>
+      </div>
+      <div class="requirements-list">
+        <article>
+          <h3>macOS 26以降</h3>
+          <p>ScreenCaptureKitのシステム音声録音とSpeechAnalyzerを使うため、macOS 26以降が前提です。</p>
+        </article>
+        <article>
+          <h3>権限許可</h3>
+          <p>初回起動時にマイク、画面収録/システム音声、音声認識の許可が必要です。</p>
+        </article>
+        <article class="notice-card">
+          <h3>配布について</h3>
+          <p data-release-notarization>このZIPはDeveloper ID署名とnotarizationが完了した配布物です。初回起動時も通常のGatekeeper検証を通過できます。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="download" class="download-section" aria-labelledby="download-title">
+      <div class="download-copy">
+        <p class="eyebrow">Download</p>
+        <h2 id="download-title">SalesCapture 0.2.0を試す</h2>
+        <p>ZIPをダウンロードして展開し、<code>SalesCapture.app</code> をアプリケーションフォルダまたは任意の場所から起動してください。</p>
+      </div>
+      <div class="download-panel">
+        <a class="primary-action full" href="downloads/SalesCapture-0.2.0.app.zip" download>
+          macOS版をダウンロード
+        </a>
+        <a class="checksum-link" href="downloads/SalesCapture-0.2.0.app.zip.sha256" download>
+          SHA-256 checksum
+        </a>
+        <ol>
+          <li>ZIPを展開する</li>
+          <li>SalesCapture.appを起動する</li>
+          <li>録音前にマイクとシステム音声の権限を許可する</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>SalesCapture</span>
+    <span>Local-first macOS meeting capture</span>
+  </footer>
+  <script>
+    async function applyReleaseMetadata() {
+      try {
+        const response = await fetch("downloads/release.json");
+        if (!response.ok) return;
+        const release = await response.json();
+        const archive = release.archive || "downloads/SalesCapture-0.2.0.app.zip";
+        const checksum = `${archive}.sha256`;
+        document.querySelectorAll('a[href="downloads/SalesCapture-0.2.0.app.zip"]').forEach((link) => {
+          link.href = archive;
+        });
+        document.querySelectorAll('a[href="downloads/SalesCapture-0.2.0.app.zip.sha256"]').forEach((link) => {
+          link.href = checksum;
+        });
+        document.querySelectorAll("[data-release-notarization]").forEach((element) => {
+          element.textContent = release.notarized
+            ? "このZIPはDeveloper ID署名とnotarizationが完了した配布物です。初回起動時も通常のGatekeeper検証を通過できます。"
+            : "このZIPは内部テスト用で、公証済み配布物ではありません。Developer ID notarizationが完了するまで、初回起動時にGatekeeperの確認が出る場合があります。";
+        });
+      } catch {
+        // The checked-in page can be viewed before release metadata is generated.
+      }
+    }
+
+    applyReleaseMetadata();
+  </script>
+</body>
+</html>

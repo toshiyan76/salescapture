@@ -1,0 +1,10 @@
+{
+  "name": "SalesCapture",
+  "version": "0.2.0",
+  "platform": "macOS 26+",
+  "archive": "downloads/SalesCapture-0.2.0.app.zip",
+  "checksum": "2468ce50d1d33e5231fe15c8e539490139838ccd989228ea8bc21c0b0d1bc6e0",
+  "sizeBytes": 2775757,
+  "notarized": true,
+  "generatedAt": "2026-06-16T13:43:55Z"
+}
