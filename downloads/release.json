@@ -1,10 +1,10 @@
 {
   "name": "SalesCapture",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "platform": "macOS 26+",
-  "archive": "downloads/SalesCapture-0.2.0.app.zip",
-  "checksum": "2468ce50d1d33e5231fe15c8e539490139838ccd989228ea8bc21c0b0d1bc6e0",
-  "sizeBytes": 2775757,
+  "archive": "downloads/SalesCapture-0.3.0.app.zip",
+  "checksum": "6b3856941bd878926bb4433d01ceb5ea391711b9a58faa673cf6fb3a2b46f8da",
+  "sizeBytes": 2906890,
   "notarized": true,
-  "generatedAt": "2026-06-16T13:43:55Z"
+  "generatedAt": "2026-07-19T12:30:24Z"
 }

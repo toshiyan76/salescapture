@@ -18,6 +18,7 @@
       <a href="#workflow">流れ</a>
       <a href="#artifacts">保存内容</a>
       <a href="#requirements">動作条件</a>
+      <a href="#pricing">料金</a>
       <a class="nav-download" href="#download">ダウンロード</a>
     </nav>
   </header>
@@ -66,7 +67,7 @@
           マイク音声と相手側のシステム音声を別々に保存し、文字起こし、要約、次アクション、フォローアップ文面の下書きまで、このMac上で扱えます。
         </p>
         <div class="hero-actions">
-          <a class="primary-action" href="downloads/SalesCapture-0.2.0.app.zip" download>
+          <a class="primary-action" href="downloads/SalesCapture-0.3.0.app.zip" download>
             macOS版をダウンロード
           </a>
           <a class="secondary-action" href="#requirements">
@@ -76,7 +77,7 @@
         <ul class="hero-points" aria-label="SalesCaptureの主な特徴">
           <li>マイク / 相手音声をチャンネル分離</li>
           <li>文字起こしと要約はローカル保存</li>
-          <li>公証済みビルド 0.2.0</li>
+          <li>公証済みビルド 0.3.0</li>
         </ul>
       </div>
     </section>
@@ -84,7 +85,7 @@
     <section class="release-strip" aria-label="配布情報">
       <div>
         <span class="label">Version</span>
-        <strong>0.2.0</strong>
+        <strong>0.3.0</strong>
       </div>
       <div>
         <span class="label">Platform</span>
@@ -192,14 +193,14 @@
     <section id="download" class="download-section" aria-labelledby="download-title">
       <div class="download-copy">
         <p class="eyebrow">Download</p>
-        <h2 id="download-title">SalesCapture 0.2.0を試す</h2>
+        <h2 id="download-title">SalesCapture 0.3.0を試す</h2>
         <p>ZIPをダウンロードして展開し、<code>SalesCapture.app</code> をアプリケーションフォルダまたは任意の場所から起動してください。</p>
       </div>
       <div class="download-panel">
-        <a class="primary-action full" href="downloads/SalesCapture-0.2.0.app.zip" download>
+        <a class="primary-action full" href="downloads/SalesCapture-0.3.0.app.zip" download>
           macOS版をダウンロード
         </a>
-        <a class="checksum-link" href="downloads/SalesCapture-0.2.0.app.zip.sha256" download>
+        <a class="checksum-link" href="downloads/SalesCapture-0.3.0.app.zip.sha256" download>
           SHA-256 checksum
         </a>
         <ol>
@@ -209,11 +210,57 @@
         </ol>
       </div>
     </section>
+
+    <section id="pricing" class="section pricing-section" aria-labelledby="pricing-title">
+      <div class="section-heading">
+        <p class="eyebrow">Pricing</p>
+        <h2 id="pricing-title">まず30日、無料で試せます</h2>
+        <p>ダウンロードするだけで、カード登録もアカウント作成も不要で全機能を30日間使えます。続ける場合だけ、サブスクリプションを開始してください。</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card">
+          <h3>無料トライアル</h3>
+          <p class="price"><strong>¥0</strong><span> / 30日間</span></p>
+          <ul>
+            <li>すべての機能を利用可能</li>
+            <li>カード登録・アカウント不要</li>
+            <li>期間終了後も記録の閲覧・書き出しは可能</li>
+          </ul>
+          <a class="primary-action full" href="#download">ダウンロードして試す</a>
+        </article>
+        <article class="price-card">
+          <h3>月額プラン</h3>
+          <p class="price"><strong>¥500</strong><span> / 月(税込)</span></p>
+          <ul>
+            <li>録音・文字起こし・要約・営業アドバイス無制限</li>
+            <li>1ライセンスで2台のMacまで</li>
+            <li>いつでも解約可能</li>
+          </ul>
+          <a class="secondary-action full" data-checkout="monthly" href="#pricing">月額プランを開始</a>
+        </article>
+        <article class="price-card featured">
+          <h3>年額プラン</h3>
+          <p class="price"><strong>¥5,000</strong><span> / 年(税込)</span></p>
+          <p class="price-note">2ヶ月分お得</p>
+          <ul>
+            <li>月額プランと同じ内容</li>
+            <li>1ライセンスで2台のMacまで</li>
+            <li>いつでも解約可能</li>
+          </ul>
+          <a class="secondary-action full" data-checkout="yearly" href="#pricing">年額プランを開始</a>
+        </article>
+      </div>
+      <div class="pricing-trust" aria-label="購入前の確認事項">
+        <p><strong>30日返金保証</strong><span>購入後30日以内なら理由を問わず全額返金します。</span></p>
+        <p><strong>解約はいつでも</strong><span>購入時に届くメールのリンクから、いつでも自分で解約できます。解約後の自動請求はありません。</span></p>
+        <p><strong>カード情報は非保持</strong><span>決済は Polar (Merchant of Record) が処理し、開発者はカード情報を保持しません。</span></p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <span>SalesCapture</span>
-    <span>Local-first macOS meeting capture</span>
+    <span><a href="terms.html">利用規約</a> · <a href="privacy.html">プライバシーポリシー</a></span>
   </footer>
   <script>
     async function applyReleaseMetadata() {
@@ -221,12 +268,12 @@
         const response = await fetch("downloads/release.json");
         if (!response.ok) return;
         const release = await response.json();
-        const archive = release.archive || "downloads/SalesCapture-0.2.0.app.zip";
+        const archive = release.archive || "downloads/SalesCapture-0.3.0.app.zip";
         const checksum = `${archive}.sha256`;
-        document.querySelectorAll('a[href="downloads/SalesCapture-0.2.0.app.zip"]').forEach((link) => {
+        document.querySelectorAll('a[href="downloads/SalesCapture-0.3.0.app.zip"]').forEach((link) => {
           link.href = archive;
         });
-        document.querySelectorAll('a[href="downloads/SalesCapture-0.2.0.app.zip.sha256"]').forEach((link) => {
+        document.querySelectorAll('a[href="downloads/SalesCapture-0.3.0.app.zip.sha256"]').forEach((link) => {
           link.href = checksum;
         });
         document.querySelectorAll("[data-release-notarization]").forEach((element) => {
@@ -240,6 +287,24 @@
     }
 
     applyReleaseMetadata();
+
+    // Phase 0 (Polar 商品作成)後にチェックアウトURLを記入する。空の間は
+    // ボタンを「決済準備中」表示にして無効化する。
+    const POLAR_CHECKOUT = {
+      monthly: "",
+      yearly: ""
+    };
+
+    document.querySelectorAll("[data-checkout]").forEach((link) => {
+      const url = POLAR_CHECKOUT[link.dataset.checkout];
+      if (url) {
+        link.href = url;
+      } else {
+        link.textContent = "決済準備中";
+        link.classList.add("disabled");
+        link.removeAttribute("href");
+      }
+    });
   </script>
 </body>
 </html>
